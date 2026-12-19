@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-canvas: #06080f;
+    --bg-surface: #0c101b;
+    --bg-elevated: #121826;
+    --border-subtle: rgba(148, 163, 184, 0.12);
+    --accent-midnight: #8b5cf6;
+    --accent-zk: #06b6d4;
+  }
+
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: #e2e8f0;
+    color-scheme: dark;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #06080f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
